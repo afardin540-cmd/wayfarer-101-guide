@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afardin540-cmd.github.io/wayfarer-101-guide/sitemap.xml
